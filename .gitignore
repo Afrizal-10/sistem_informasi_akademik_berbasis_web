@@ -1,0 +1,21 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+
+# Environment
+.env
+
+# CodeIgniter
+/writable/
+
+# Node
+/node_modules/
+
+# Composer
+/vendor/
+
+# Logs
+*.log
