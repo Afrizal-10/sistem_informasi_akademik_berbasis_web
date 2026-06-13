@@ -39,10 +39,10 @@ class CreatePengumpulan extends Migration
             ],
             'created_at' => [
                 'type' => 'DATETIME',
-                 'null' => true,
+                'null' => true,
             ],
             'updated_at' => [
-                 'type' => 'DATETIME',
+                'type' => 'DATETIME',
                 'null' => true,
             ],
         ]);
@@ -50,7 +50,13 @@ class CreatePengumpulan extends Migration
         $this->forge->addKey('id', true);
 
         $this->forge->addForeignKey('tugas_id', 'tugas', 'id', 'CASCADE', 'CASCADE');
-        $this->forge->addForeignKey('mahasiswa_id', 'users', 'id', 'CASCADE', 'CASCADE');
+        $this->forge->addForeignKey(
+            'mahasiswa_id',
+            'mahasiswa',
+            'id',
+            'CASCADE',
+            'CASCADE'
+        );
 
         $this->forge->createTable('pengumpulan');
     }
